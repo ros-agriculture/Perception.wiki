@@ -8,9 +8,12 @@ Investigator: Chinmay
 2. Convert the YAML to VOC XML files (create clean, modular converter python script)
 Investigator: Kalyan
 
-3. Training the model withe new datasets and record metrics
+3. Training the model with new datasets and record metrics
 Investigators: Chinmay, Kalyan, Matt
 
-4. Optimize the model (Augmentation, Regularization*, Loss Function, Learning Rate)
+4. Port the Model to nVIDIA Nano
+Investigator: Matt
+
+5. Optimize the model (Augmentation, Regularization*, Loss Function, Learning Rate)
 
 Target Date: 5/11/2019
